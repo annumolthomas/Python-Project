@@ -7,4 +7,4 @@ Data wrangling done through merging dataframes
 Statistic analysis like median, mode,mean where taken
 Data visualisation is done using Matplotlib ,Seaborn
 Insights are made'
-Conclusin recorded
+Conclusion recorded
